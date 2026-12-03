@@ -40,7 +40,8 @@ import {
   Atom,
   Settings,
   Compass,
-  Sun
+  Sun,
+  Languages
 } from 'lucide-react';
 import { audioEngine } from './lib/audio';
 import { LiveVoiceModal } from './components/LiveVoiceModal';
@@ -62,6 +63,7 @@ import { TimeAwareRitualsModal } from './components/TimeAwareRitualsModal';
 import { UniversalSearch } from './components/UniversalSearch';
 import { IzaLifeNav } from './components/IzaLifeNav';
 import { IzaLifeHome } from './components/IzaLifeHome';
+import { LanguageLearning } from './components/LanguageLearning';
 import { purchases } from './lib/purchases';
 import { apiFetch } from './lib/api';
 import { auth, signInWithGoogle, testConnection, saveUserProfile, syncMemoryToFirestore, deleteMemoryFromFirestore, logOut } from './lib/firebase';
@@ -129,6 +131,7 @@ export default function App() {
   const [spatialMemoryOpen, setSpatialMemoryOpen] = useState(false);
   const [universalSearchOpen, setUniversalSearchOpen] = useState(false);
   const [ritualsOpen, setRitualsOpen] = useState(false);
+  const [languageLearningOpen, setLanguageLearningOpen] = useState(false);
   const [medicalDisclaimerOpen, setMedicalDisclaimerOpen] = useState(() => {
     const storage = safeStorage();
     return storage ? storage.getItem('iza_disclaimer_accepted') !== 'true' : false;
@@ -704,6 +707,15 @@ export default function App() {
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
+          <button
+            onClick={() => setLanguageLearningOpen(true)}
+            className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-violet-500/20 hover:bg-violet-500/30 text-violet-300 border border-violet-500/40 text-[10px] font-mono font-bold transition-all cursor-pointer"
+            title="Practice a language with your AI tutor"
+          >
+            <Languages className="w-3.5 h-3.5" />
+            <span>LANGUAGE STUDIO</span>
+          </button>
+
           {/* Bioscience Workbench */}
           <button
             onClick={() => setBioscienceOpen(true)}
@@ -1721,6 +1733,11 @@ export default function App() {
         }}
       />
 
+      <LanguageLearning
+        isOpen={languageLearningOpen}
+        onClose={() => setLanguageLearningOpen(false)}
+      />
+
       {/* IZA LIFE navigation: IZA · RECALL · ＋ · PEOPLE · ME */}
       <IzaLifeNav
         onHome={() => {
@@ -1732,6 +1749,7 @@ export default function App() {
           setWebAgentOpen(false);
           setSpatialMemoryOpen(false);
           setRitualsOpen(false);
+          setLanguageLearningOpen(false);
         }}
         onRecall={() => setUniversalSearchOpen(true)}
         onPeople={() => setEntityDrawerOpen(true)}
@@ -1744,4 +1762,3 @@ export default function App() {
     </div>
   );
 }
-
