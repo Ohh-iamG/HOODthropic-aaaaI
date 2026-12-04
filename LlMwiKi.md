@@ -1,4 +1,26 @@
-﻿# HOODthropic—ǎI⋆¦ — LLM WIKI & LEARNING LOOP
+﻿<div align="center">
+  ✦ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⋆ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⋆ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦
+  <br />
+  <img width="1786" height="19" alt="ei night sky line" src="https://github.com/user-attachments/assets/9c5be2d1-b80b-4e39-9f04-5bcec87f5603" />
+  <br />
+  <img width="500" height="500" alt="EI Atmospheric OS" src="./assets/planet-blue.png" />
+
+  # HOODthropic—ǎI⋆¦ — LLM WIKI & LEARNING LOOP
+
+  <img width="110" height="110" alt="EI Biophysical OS" src="./assets/planet-green.png" />
+  &nbsp;&nbsp;&nbsp;
+  <img width="110" height="110" alt="EI Industrial OS" src="./assets/planet-orange.png" />
+  &nbsp;&nbsp;&nbsp;
+  <img width="110" height="110" alt="EI Native OS" src="./assets/planet-purple.png" />
+  &nbsp;&nbsp;&nbsp;
+  <img width="110" height="110" alt="EI Native Speckle" src="./assets/planet-native.png" />
+  &nbsp;&nbsp;&nbsp;
+  <img width="110" height="110" alt="EI Rainbow OS" src="./assets/planet-rainbow.jpg" />
+  &nbsp;&nbsp;&nbsp;
+  <img width="110" height="110" alt="EI Atmospheric OS" src="./assets/planet-blue.png" />
+  <br />
+  <img width="1786" height="19" alt="ei night sky line" src="https://github.com/user-attachments/assets/9c5be2d1-b80b-4e39-9f04-5bcec87f5603" />
+</div>
 
 > **CORE LAW:** An AI that learns for life never overwrites history — it records provenance, links concepts, tests candidates, and supersedes outdated assumptions (`THEN ≠ NOW`).
 
@@ -15,7 +37,6 @@ This directory contains canonical local experiment records, not a disposable cac
 * **Apply (`apply`):** Only modifies the selected installed skill after a passing evaluation gate. A rejected candidate leaves the active skill untouched.
 * **Rollback (`rollback`):** Restores an accepted change when the skill still matches its recorded snapshot. Both `apply` and `rollback` refuse concurrent edits.
 * **Crash Recovery:** If a process dies during a transition, rerun the exact same command to complete it. Inspect both `lock/` and `.wiki-evolve-lock/` before removing stale empty lock directories.
-* **Reference:** See `references/evolution-workflow.md` for capture, consolidation, evaluation, promotion, and recovery.
 
 ---
 
@@ -43,3 +64,15 @@ This directory contains canonical local experiment records, not a disposable cac
 * **Zero Orphan Concepts:** Every promoted concept page links back to `index.md`.
 * **No Silent Overwrites:** Every contradiction generates a `memory_revision` record (`confirmation`, `correction`, `supersession`, `conflict_detected`).
 * **Strict Vault Isolation:** Zero `vault` or `secret_prohibited` records appear in embeddings, lint graphs, or synthesis exports.
+
+---
+
+<div align="center">
+  ✦ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⋆ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⋆ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦
+  <br />
+  <img width="1786" height="19" alt="ei night sky line" src="https://github.com/user-attachments/assets/9c5be2d1-b80b-4e39-9f04-5bcec87f5603" />
+  <br />
+  <img width="794" height="50" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/25fe2011-aadf-4673-be02-ecce81b8f793" />
+  <br />
+  <sub>™ 2026 — EARTH—I PTY LTD • ACN 698 220 692 • ABN 15 698 220 692 • Registered trademarks of EARTH—I • All rights reserved.</sub>
+</div>
