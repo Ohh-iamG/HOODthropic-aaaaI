@@ -1,8 +1,20 @@
-# IZA OS — Repo-Accurate Architecture Snapshot
+<div align="center">
+  ✦ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⋆ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⋆ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦
+  <br />
+  <img width="1786" height="19" alt="ei night sky line" src="https://github.com/user-attachments/assets/9c5be2d1-b80b-4e39-9f04-5bcec87f5603" />
+  <br />
+  <img width="500" height="500" alt="blue" src="https://github.com/user-attachments/assets/46322a20-db80-45a8-8ae8-3fa4921a86ed" />
+
+  # IZA OS - Repo-Accurate Architecture Snapshot
+
+  <img width="1786" height="19" alt="ei night sky line" src="https://github.com/user-attachments/assets/9c5be2d1-b80b-4e39-9f04-5bcec87f5603" />
+</div>
+
+
 
 > This version reflects what is actually implemented in this workspace, not the more idealized product vision.
 
----
+
 
 ## 1. What this project really is
 
@@ -69,7 +81,12 @@ The schema in [src/db/schema.ts](src/db/schema.ts) defines the actual persisted 
 
 The data access layer is in [src/db/users.ts](src/db/users.ts).
 
----
+
+
+
+<img width="1786" height="19" alt="ei night sky line" src="https://github.com/user-attachments/assets/9c5be2d1-b80b-4e39-9f04-5bcec87f5603" />
+
+
 
 ## 4. Actual database model
 
@@ -134,7 +151,7 @@ These endpoints are actually present or clearly implemented in the codebase:
 | /api/secrets | secret listing flow |
 | /live | WebSocket live audio bridge |
 
----
+<img width="1786" height="19" alt="ei night sky line" src="https://github.com/user-attachments/assets/9c5be2d1-b80b-4e39-9f04-5bcec87f5603" />
 
 ## 8. Build and run commands
 
@@ -177,3 +194,14 @@ It matches the project’s intent, but the honest version is:
 - slightly more polished design language than the exact implementation
 
 This is the repo-accurate interpretation of IZA OS.
+<img width="1786" height="19" alt="ei night sky line" src="https://github.com/user-attachments/assets/9c5be2d1-b80b-4e39-9f04-5bcec87f5603" />
+
+---
+
+<div align="center">
+  ✦ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⋆ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⋆ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦
+  <br />
+  <img width="794" height="50" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/25fe2011-aadf-4673-be02-ecce81b8f793" />
+  <br />
+  <sub>™ 2026 — EARTH—I PTY LTD • ACN 698 220 692 • ABN 15 698 220 692 • Registered trademarks of EARTH—I • All rights reserved.</sub>
+</div>
