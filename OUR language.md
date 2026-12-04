@@ -11,7 +11,9 @@
   <br />
   <img width="987" height="25" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/6b372858-946e-45bf-a106-420f2941c1af" />
 </div>
-# HOODthropic—ǎI
+
+
+#   HOODthropic—ǎI
 
 
 
