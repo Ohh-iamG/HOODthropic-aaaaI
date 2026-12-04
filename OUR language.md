@@ -1,3 +1,16 @@
+﻿<div align="center">
+  <img width="28" height="28" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="16" height="16" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="34" height="34" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="18" height="18" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="26" height="26" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  <br />
+  <img width="987" height="25" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/6b372858-946e-45bf-a106-420f2941c1af" />
+</div>
 # HOODthropic—ǎI
 
 
@@ -1007,6 +1020,19 @@ I'd make this a core part of her prompt.
 
 
 ==========================================================
+
+<div align="center">
+  <img width="16" height="16" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="24" height="24" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="14" height="14" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="20" height="20" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  <br />
+  <img width="987" height="25" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/6b372858-946e-45bf-a106-420f2941c1af" />
+</div>
+
 IZA — INTERNAL KNOWLEDGE TO NATURAL RELATIONSHIP LANGUAGE
 ==========================================================
  
@@ -1101,6 +1127,19 @@ And there is another layer I'd add after this: IZA's Relationship Age Engine, sp
 
 
 ==========================================================
+
+<div align="center">
+  <img width="16" height="16" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="24" height="24" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="14" height="14" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="20" height="20" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  <br />
+  <img width="987" height="25" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/6b372858-946e-45bf-a106-420f2941c1af" />
+</div>
+
 IZA — INTERNAL KNOWLEDGE TO NATURAL RELATIONSHIP LANGUAGE
 ==========================================================
  
@@ -1198,6 +1237,19 @@ Those should stay separate.
 
 ```
 ==========================================================
+
+<div align="center">
+  <img width="16" height="16" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="24" height="24" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="14" height="14" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="20" height="20" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  <br />
+  <img width="987" height="25" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/6b372858-946e-45bf-a106-420f2941c1af" />
+</div>
+
 IZA MEMORY CONFIDENCE & CONSENT PROTOCOL
 ==========================================================
  
@@ -4339,4 +4391,17 @@ Model = intelligence
  Policies = boundaries
  IZA = the personality and relationship joining all of it together
 And yes, the more of that architecture you establish deliberately now, the less you have to depend on a single model prompt behaving perfectly every time.
+
+
+<div align="center">
+  <img width="16" height="16" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="24" height="24" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="14" height="14" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img width="20" height="20" alt="star" src="https://github.com/user-attachments/assets/082715ac-de21-4c4e-b964-25649732e8a3" />
+  <br />
+  <img width="987" height="25" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/6b372858-946e-45bf-a106-420f2941c1af" />
+</div>
 
