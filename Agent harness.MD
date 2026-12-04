@@ -4,7 +4,7 @@
   <img width="987" height="25" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/6b372858-946e-45bf-a106-420f2941c1af" />
 </div>
 
-# HOODthropic—ǎI⋆¦ — AGENT HARNESS
+# HOODthropic—ǎI — AGENT HARNESS
 
 An agent harness, or agent scaffold, is the software layer surrounding a large language model that enables it to function as an AI agent. It commonly manages prompts, context, tool use, memory, execution state, operational constraints, sandboxes, permissions, and the processing of results. The harness connects the model to internal and external computer hardware, software, data files, databases, web browsers, command-line interfaces, and application programming interfaces, while controlling how the agent accesses and uses these resources to complete multi-step tasks.[21][22]
 
