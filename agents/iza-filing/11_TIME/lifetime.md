@@ -1,0 +1,3 @@
+﻿# Time Horizons
+
+NOW -> SESSION -> DAILY -> WEEKLY -> MONTHLY -> YEARLY -> MULTI-YEAR (THEN != NOW) -> LIFETIME.
