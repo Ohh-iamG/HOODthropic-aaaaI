@@ -201,7 +201,7 @@ This is the repo-accurate interpretation of IZA OS.
 <div align="center">
   ✦ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⋆ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✧ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ⋆ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ✦
   <br />
-  <img width="794" height="50" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/25fe2011-aadf-4673-be02-ecce81b8f793" />
+  <img width="1794" height="50" alt="EI STORY STICK LOGO" src="https://github.com/user-attachments/assets/25fe2011-aadf-4673-be02-ecce81b8f793" />
   <br />
   <sub>™ 2026 — EARTH—I PTY LTD • ACN 698 220 692 • ABN 15 698 220 692 • Registered trademarks of EARTH—I • All rights reserved.</sub>
 </div>
